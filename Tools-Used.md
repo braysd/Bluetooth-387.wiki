@@ -12,7 +12,7 @@ This chip is the primary focus of the project and connects directly the Rx/Tx pi
 
 ![](https://cdn-shop.adafruit.com/970x728/50-07.jpg)
 ## WS2812B LED Driver Strip
-https://a.pololu-files.com/picture/0J4992.600x480.jpg?a82dc26372d553f1bb7e46b4af03602f
+![](https://a.pololu-files.com/picture/0J4992.600x480.jpg?a82dc26372d553f1bb7e46b4af03602f)
 60ct LED strip that communicates directly with the Uno.
 ## Computer with Bluetooth Master Chip
 Connected to the HC-06 using Tera Term and the integrated chip within the Computer over bluetooth.
