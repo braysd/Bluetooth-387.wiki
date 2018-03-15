@@ -1,6 +1,7 @@
 # Hardware Used
 ## HC-06 Bluetooth Chip
 ![](http://www.robotistan.com/hc06-serial-port-bluetooth-module-12526-82-B.jpg)
+
 This chip is the primary focus of the project and connects directly the Rx/Tx pins as well as PWR and Ground on the Arduino. It reads the trasmitted data from the computer and spits it into the Arduino Rx Tx pins as if it were from the physical Serial COM itself.
 **Features:**
 **2.4GHz communication band**
@@ -13,7 +14,7 @@ This chip is the primary focus of the project and connects directly the Rx/Tx pi
 ## WS2812B LED Driver Strip
 60ct LED strip that communicates directly with the Uno.
 ## Computer with Bluetooth Master Chip
-connected to the HC-06
+Connected to the HC-06 using Tera Term and the integrated chip within the Computer over bluetooth.
 # Software Used
 ## Arduino IDE
 ![](https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_1489713252/arduino-ide.png)
